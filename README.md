@@ -69,7 +69,7 @@ I am a 27 year old developer, I love coding and learning new technologies.
 
 ### GitHub Stats
 
-![Williamloree's github stats](https://github-readme-stats.vercel.app/api?username=williamloree&count_private=true&theme=tokyonight)
+![Williamloree's github stats](https://github-stats.vercel.app/api?username=williamloree&show_icons=true&theme=transparent)
 
 [course]: http://iducation.fr
 [website]: http://williamloree.fr
